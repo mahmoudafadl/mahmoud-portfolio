@@ -21,8 +21,7 @@
     --copper: #e3a572;
     --copper-soft: #f3c9a1;
     --copper-deep: #c98650;
-    --navy-ink: #0a1730
-    --radius: 22px;
+    --navy-ink: #0a1730 --radius: 22px;
     --font: 'Manrope', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --mono: 'DM Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
     --container: 1160px;
@@ -2944,11 +2943,9 @@ button {
     line-height: 1.8
 }
 
-@media(max-width:820px) {
-}
+@media(max-width:820px) {}
 
-@media(max-width:580px) {
-}
+@media(max-width:580px) {}
 
 
 /* ==========================================
@@ -4415,4 +4412,53 @@ button {
     border-radius: 50%;
     background: var(--baby);
     box-shadow: 0 0 7px rgba(137, 207, 240, .8)
+}
+
+/* ---------- Weather ETL card: mobile-only fix ---------- */
+@media(max-width:560px) {
+    .etl-visual {
+        height: 262px
+    }
+
+    .etl-visual .stream-ribbon {
+        bottom: 50px
+    }
+}
+
+/* very small phones (320 / 360): fit the 5 steps + keep ribbon on one line */
+@media(max-width:370px) {
+    .etl-visual .weather-pipeline-flow {
+        left: 8px;
+        right: 8px;
+        gap: 3px
+    }
+
+    .etl-visual .pipeline-node {
+        flex: 1 1 0;
+        min-width: 0;
+        width: auto;
+        padding: 0 2px
+    }
+
+    .etl-visual .pipeline-node>span {
+        font-size: 9px
+    }
+
+    .etl-visual .pipeline-node strong,
+    .etl-visual .pipeline-node small {
+        font-size: 8.5px;
+        text-align: center
+    }
+
+    .etl-visual .pipeline-arrow {
+        flex: none;
+        font-size: 11px
+    }
+
+    .etl-visual .stream-ribbon {
+        white-space: nowrap;
+        font-size: 8.5px;
+        letter-spacing: .1px;
+        gap: 6px
+    }
 }
