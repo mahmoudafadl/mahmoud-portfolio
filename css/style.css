@@ -4462,3 +4462,8 @@ button {
         gap: 6px
     }
 }
+
+/* Prevent horizontal overflow from skill tooltips */
+#skills {
+    overflow-x: clip;
+}
