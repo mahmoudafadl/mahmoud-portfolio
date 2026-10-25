@@ -124,7 +124,7 @@ button {
 
 .brand-name {
     font-weight: 800;
-    font-size: 13px;
+    font-size: 13.5px;
     line-height: 1.3;
     letter-spacing: -.2px;
     color: var(--gold);
@@ -2405,7 +2405,7 @@ button {
     }
 
     .brand-name {
-        font-size: 12px
+        font-size: 13.5px
     }
 
     .hero {
@@ -2413,7 +2413,7 @@ button {
     }
 
     .eyebrow {
-        font-size: 8px;
+        font-size: 9px;
         gap: 6px;
         letter-spacing: .6px;
         padding: 8px 9px
@@ -3289,10 +3289,6 @@ button {
 .contact-links a:hover .contact-link-icon {
     color: var(--gold-bright);
     border-color: rgba(246, 216, 120, .5)
-}
-
-.contact-links .icon-whatsapp {
-    color: #5ee08a
 }
 
 @media(max-width:560px) {
@@ -4518,7 +4514,7 @@ button {
         min-height: 44px;
         padding-inline: 12px;
         gap: 9px;
-        font-size: 10px;
+        font-size: clamp(10px, 3vw, 12px);
         white-space: nowrap;
         margin-inline: auto;
     }
@@ -4576,7 +4572,7 @@ button {
     .contact-email {
         padding-inline: 10px;
         gap: 7px;
-        font-size: 9.5px;
+        font-size: 10px;
     }
 
     .gmail-chip {
@@ -4624,5 +4620,37 @@ button {
 
     .etl-visual .stream-ribbon {
         bottom: 50px
+    }
+}
+
+/* ---------- Projects: Explore more on GitHub ---------- */
+.projects-more {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* ---------- Footer brand: slightly smaller than the header ---------- */
+.footer-brand .brand-mark {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+}
+
+.footer-brand .brand-name {
+    font-size: 11px;
+}
+
+.footer-brand .brand-name>span {
+    font-size: 8px;
+}
+
+@media (max-width: 580px) {
+    .footer-brand .brand-name {
+        font-size: 10.5px;
+    }
+
+    .footer-brand .brand-name>span {
+        font-size: 7.5px;
     }
 }
