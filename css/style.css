@@ -4488,3 +4488,141 @@ button {
         font-size: 10px
     }
 }
+
+/* ---------- Mobile: balanced contact section and footer ---------- */
+@media (max-width: 580px) {
+    .contact-section {
+        padding: 66px 0 58px;
+    }
+
+    .contact-container .section-label {
+        margin-bottom: 13px;
+    }
+
+    .contact-container h2 {
+        font-size: clamp(28px, 8.3vw, 34px);
+        line-height: 1.17;
+        letter-spacing: -1.25px;
+        text-wrap: balance;
+    }
+
+    .contact-copy {
+        max-width: 38ch;
+        font-size: 12px;
+        line-height: 1.8;
+        margin: 16px auto 21px;
+    }
+
+    .contact-email {
+        max-width: 100%;
+        min-height: 44px;
+        padding-inline: 12px;
+        gap: 9px;
+        font-size: 10px;
+        white-space: nowrap;
+        margin-inline: auto;
+    }
+
+    .gmail-chip {
+        width: 26px;
+        height: 26px;
+        flex-basis: 26px;
+    }
+
+    .gmail-chip svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .contact-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        justify-items: stretch;
+        gap: 10px;
+        margin-top: 24px;
+    }
+
+    .contact-links a {
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+        box-sizing: border-box;
+        justify-content: center;
+        gap: 6px;
+        padding: 6px;
+        font-size: clamp(9px, 2.7vw, 10px);
+        white-space: nowrap;
+    }
+
+    .contact-link-icon {
+        width: 26px;
+        height: 26px;
+        flex: 0 0 26px;
+    }
+
+    .footer-copy {
+        text-align: center;
+    }
+}
+
+/* ---------- Extra-small mobile screens ---------- */
+@media (max-width: 370px) {
+    .contact-container h2 {
+        font-size: 28px;
+        letter-spacing: -1.1px;
+    }
+
+    .contact-email {
+        padding-inline: 10px;
+        gap: 7px;
+        font-size: 9.5px;
+    }
+
+    .gmail-chip {
+        width: 24px;
+        height: 24px;
+        flex-basis: 24px;
+    }
+
+    .gmail-chip svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .contact-links {
+        gap: 9px;
+    }
+
+    .contact-links a {
+        gap: 5px;
+        padding-inline: 4px;
+        font-size: 9px;
+    }
+
+    .contact-link-icon {
+        width: 24px;
+        height: 24px;
+        flex-basis: 24px;
+    }
+}
+
+
+/* ---------- Weather ETL card + projects grid: 561px - 740px ---------- */
+@media(max-width:740px) {
+    .projects-grid {
+        grid-template-columns: 1fr
+    }
+
+    .project-featured {
+        grid-column: span 1
+    }
+
+    .etl-visual {
+        height: 262px
+    }
+
+    .etl-visual .stream-ribbon {
+        bottom: 50px
+    }
+}
